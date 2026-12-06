@@ -1,0 +1,17 @@
+# Local Python environments
+.venv/
+venv/
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local configuration and OS files
+.env
+.env.*
+.streamlit/secrets.toml
+.DS_Store
