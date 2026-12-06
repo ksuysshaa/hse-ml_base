@@ -1,13 +1,8 @@
 # HW1 base: прогноз цены автомобиля
 
-## Что находится в репозитории
+## Файлы
 
-| Файл | Назначение |
-| --- | --- |
-| `HW1_Regression_with_inference_base.ipynb` | Исходный шаблон задания, заполненный решениями и сохранёнными результатами |
-| `car_price_model.pickle` | Обученный Ridge-пайплайн, включая заполнение пропусков, масштабирование и кодирование категорий |
-| `app.py` | Приложение Streamlit: EDA, прогноз по CSV, коэффициенты |
-| `requirements.txt` | Зависимости для ноутбука и приложения |
+В `HW1_Regression_with_inference_base.ipynb` — решение задания с анализом данных и обучением моделей. Обученная модель сохранена в `car_price_model.pickle`; `app.py` использует её для прогнозов через Streamlit. Зависимости указаны в `requirements.txt`.
 
 ## Как запустить
 
@@ -53,4 +48,4 @@ python3.11 -m venv .venv
 
 ## Опубликованное приложение
 
-Ссылка на Streamlit Community Cloud: добавьте после публикации.
+Ссылка на Streamlit Community Cloud: https://hse-mlbase-cttdkjvkhwypp6a8ipyzyx.streamlit.app/
